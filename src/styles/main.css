@@ -1,0 +1,537 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: white;
+  background-image: url('../assets/hotel-bg 2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+a {
+  color: #90cdf4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.event-card {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid #444;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+  transform: scale(1.03);
+}
+
+.event-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.event-card .content {
+  padding: 1rem;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.welcome-page {
+  background-image: url('../assets/hotel-bg 4.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  animation: fadeIn 1s ease-in-out;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  max-width: 700px;
+  width: 90%;
+  }
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+.hotel-logo {
+  width: 350px;
+  margin: 0 auto 5rem;
+  display: block;
+  opacity: 1;
+  filter: drop-shadow(0 0 12px #facc15);
+}
+
+.headline {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.subtext {
+  font-size: 1.0rem;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.nav-buttons a {
+  display: inline-block;
+  background-color: #0f172a;
+  color: #fff;
+  margin: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.nav-buttons a:hover {
+  background-color: #1e293b;
+}
+.room-service-page {
+  /*background-image: url('../assets/hotel-bg 2.jpg');*/
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 2rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 1000px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.hotel-logo {
+  width: 350px;
+  margin: 0 auto 2rem;
+  display: block;
+  opacity: 1;
+  filter: drop-shadow(0 0 12px #facc15);
+}
+
+.room-service-title {
+  font-size: 2.4rem;
+  color: #facc15;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.subtext {
+  color: #cbd5e1;
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.service-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.service-card {
+  background-color: #1e293b;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.service-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.service-details {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.service-details h2 {
+  font-size: 1.4rem;
+  color: #fbbf24;
+  margin-bottom: 0.5rem;
+}
+
+.service-details p {
+  font-size: 1rem;
+  color: #cbd5e1;
+  margin-bottom: 1rem;
+}
+
+.request-button {
+  background-color: #facc15;
+  color: #1e293b;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.request-button:hover {
+  background-color: #fde68a;
+}
+.back-button {
+  display: block;
+  text-align: center;
+  margin: 2rem auto 0;
+  color: #facc15;
+  background-color: transparent;
+  border: 2px solid #facc15;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  width: fit-content;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.back-button:hover {
+  background-color: #facc15;
+  color: #0f172a;
+} 
+.language-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  padding: 2rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  outline: none;
+}
+
+.hotel-logo {
+  width: 300px;
+  opacity: 0.85;
+  margin-bottom: 1rem;
+}
+
+.language-title {
+  font-size: 2.25rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 600px;
+}
+
+.language-tile {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.language-tile:hover {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.language-tile.focused {
+  border-color: gold;
+  background: rgba(255, 215, 0, 0.2);
+  box-shadow: 0 0 10px gold;
+}
+
+.back-link {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.back-link a {
+  color: #38bdf8;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.back-link a:hover {
+  text-decoration: underline;
+}
+/* Already shared styles */
+.background-section {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+.overlay {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  width: 90%;
+  max-width: 1200px;
+}
+.hotel-logo {
+  width: 320px;
+  margin: 0 auto 2rem;
+  display: block;
+  filter: drop-shadow(0 0 12px #facc15);
+}
+.headline {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #facc15;
+}
+.subtext {
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  color: #cbd5e1;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 0;
+}
+.event-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  overflow: hidden;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+.event-card:hover {
+  transform: scale(1.03);
+}
+.event-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.event-card .content {
+  padding: 1.25rem;
+  text-align: left;
+}
+.event-card h2 {
+  font-size: 1.4rem;
+  color: #fbbf24;
+  margin-bottom: 0.5rem;
+}
+.event-card p {
+  font-size: 1rem;
+  color: #d1d5db;
+  line-height: 1.5;
+}
+.back-button {
+  display: block;
+  margin: 2rem auto 0;
+  color: #facc15;
+  background-color: transparent;
+  border: 2px solid #facc15;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+.back-button:hover {
+  background-color: #facc15;
+  color: #0f172a;
+}
+.exit-tv-button {
+  background-color: #d4af37;
+  color: black;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.exit-tv-button:hover {
+  background-color: #bfa334;
+}
+.time-date-display {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  color: #ffffffcc;
+  background: rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  z-index: 10;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.6);
+}
+.nav-buttons a:focus,
+.nav-buttons button:focus {
+  outline: 2px solid gold;
+  border-radius: 10px;
+}
+.weather-panel {
+ position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #ffffffcc;
+  background: rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  z-index: 10;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.6);
+}
+
+.weather-temp {
+  font-size: 20px;
+}
+
+.weather-condition {
+  font-size: 14px;
+  opacity: 0.8;
+}
+ .schedule-inputs {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #fff;
+}
+
+.schedule-inputs input[type="date"] {
+  padding: 8px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border: 1px solid gold;
+  font-weight: bold;
+}
+
+.time-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.slot {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+}
+
+.slot input {
+  margin-right: 10px;
+  accent-color: gold;
+}
+
+.slot.selected {
+  border-color: gold;
+  background: rgba(255, 215, 0, 0.15);
+}
+
+.disclaimer {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #ffcb05;
+  font-style: italic;
+}
+.popup {
+  animation: fadeIn 0.3s ease-in-out;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 15, 15, 0.75);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+}
+
+.popup-content {
+  background-color: #ffffff;
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  max-width: 500px;
+  text-align: center;
+  color: #000;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.popup-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.popup .request-button {
+  background-color: #b9975b;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}

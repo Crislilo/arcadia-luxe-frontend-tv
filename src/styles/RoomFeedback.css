@@ -1,0 +1,191 @@
+/* === GLOBAL RESET === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: white;
+}
+
+/* === PAGE BACKGROUND === */
+.feedback-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 1.5s ease-in-out both;
+}
+
+/* === FEEDBACK CONTAINER === */
+.feedback-box {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 20px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 600px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+  animation: fadeIn 1.2s ease-out both;
+}
+
+/* === LOGO === */
+.feedback-logo {
+  width: 120px;
+  opacity: 0.85;
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+/* === TITLES === */
+.feedback-title,
+.centered-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: gold;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px black;
+}
+
+.feedback-subtitle {
+  text-align: center;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+/* === RATING ROWS === */
+.rating-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 15px 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  transition: 0.3s;
+  font-size: 1.5rem;
+}
+
+.rating-row.focused {
+  outline: 3px solid gold;
+  box-shadow: 0 0 10px gold;
+}
+
+/* === CATEGORY LABEL === */
+.category-label {
+  flex: 1;
+  color: #fff;
+}
+
+/* === EMOJI RATING BAR === */
+.emoji-bar {
+  display: flex;
+  gap: 10px;
+}
+
+.emoji-option {
+  font-size: 2rem;
+  opacity: 0.4;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.emoji-option.selected {
+  opacity: 1;
+  transform: scale(1.4);
+}
+
+/* === SUBMIT BUTTON === */
+.submit-feedback {
+  margin-top: 30px;
+  padding: 15px;
+  background: linear-gradient(to right, gold, orange);
+  color: #000;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.submit-feedback.focused {
+  outline: 3px solid white;
+  box-shadow: 0 0 12px white;
+}
+
+/* === BACK BUTTON (Centered & Remote Focus Support) === */
+.centered-back-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.back-button-link {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  font-size: 1.2rem;
+  text-decoration: none;
+  border: 1px solid gold;
+  transition: background 0.3s;
+}
+
+.back-button-link:hover,
+.focused .back-button-link {
+  background-color: rgba(255, 215, 0, 0.3);
+  outline: 2px solid gold;
+}
+
+/* === OPTIONAL TEXTAREA FEEDBACK === */
+.feedback-textarea {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 12px;
+  border: none;
+  resize: none;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: black;
+}
+
+/* === OPTIONAL STARS (Legacy Support) === */
+.stars-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.stars-container span {
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.stars-container span:hover,
+.stars-container span.hovered,
+.stars-container span.selected {
+  color: gold;
+  transform: scale(1.3);
+  text-shadow: 0 0 8px gold;
+}
+
+/* === FADE-IN ANIMATION === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

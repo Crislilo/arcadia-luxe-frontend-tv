@@ -1,0 +1,210 @@
+.menu-page {
+  height: 100vh;
+  width: 100%;
+  background-image: url('../assets/hotel-bg 2.jpg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  color: #f8f8f8;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.7);
+  width: 95%;
+  max-width: 1400px;
+  height: 95%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+}
+
+.menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.menu-header h1 {
+  font-size: 2.4rem;
+  color: gold;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.back-button {
+  background: none;
+  border: 2px solid gold;
+  color: gold;
+  padding: 8px 16px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.back-button:hover,
+.back-button:focus {
+  background: gold;
+  color: #1e1e1e;
+  outline: none;
+}
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.menu-card {
+  background: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-card:hover {
+  transform: scale(1.03);
+}
+
+.menu-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.menu-info {
+  padding: 16px;
+  position: relative;
+}
+
+.menu-info h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.price {
+  font-size: 1.1rem;
+  color: #facc15;
+}
+
+.price.offer {
+  color: #facc15;
+  font-weight: bold;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #e0e0e0;
+  margin-right: 6px;
+}
+
+.new-price {
+  color: #facc15;
+  font-size: 1.2rem;
+}
+
+.offer-badge {
+  background: crimson;
+  color: white;
+  font-size: 0.8rem;
+  padding: 3px 8px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+.menu-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  border-top: 1px solid gold;
+  padding-top: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.contact-info p {
+  margin: 4px 0;
+  font-size: 1rem;
+  color: #e5e5e5;
+}
+
+.qr-code img {
+  height: 100px;
+  border: 2px solid #facc15;
+  border-radius: 8px;
+}
+
+.qr-code p {
+  text-align: center;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Remote usability */
+button:focus,
+.menu-card:focus {
+  outline: 3px solid gold;
+}
+.centered-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.restaurant-logo {
+  height: 80px;
+  margin-bottom: 12px;
+  filter: drop-shadow(2px 2px 4px #000);
+}
+
+.menu-header h1 {
+  font-size: 2.4rem;
+  color: gold;
+  text-shadow: 2px 2px 4px #000;
+  text-align: center;
+}
+
+.bottom-back-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.back-button {
+  background: none;
+  border: 2px solid gold;
+  color: gold;
+  padding: 10px 22px;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.back-button:hover,
+.back-button:focus {
+  background: gold;
+  color: #1e1e1e;
+  outline: none;
+}
+.menu-card.focused,
+.back-button.focused {
+  outline: 2px solid gold;
+  box-shadow: 0 0 10px gold;
+  transition: outline 0.2s ease, box-shadow 0.2s ease;
+}
